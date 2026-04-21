@@ -1,0 +1,15 @@
+{
+  "name": "detocs-vendored-binaries",
+  "version": "0.1.0",
+  "main": "index.js",
+  "types": "./index.d.ts",
+  "scripts": {
+    "install": "node download-binaries.mjs"
+  },
+  "dependencies": {
+    "@felipecrs/decompress-tarxz": "^4.0.0",
+    "@xhmikosr/decompress-unzip": "^7.1.0",
+    "@xhmikosr/downloader": "^15.2.0",
+    "hasha": "^6.0.0"
+  }
+}
